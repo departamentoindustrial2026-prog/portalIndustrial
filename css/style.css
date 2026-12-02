@@ -6318,3 +6318,317 @@ CELULAR
     .nota-directorio strong {
         color: #333;
     }
+
+    /* CONTENEDOR GENERAL */
+.linkedin-guide {
+    background: #f5f7fb;
+    padding: 75px 25px;
+    font-family: inherit;
+    color: #172f46;
+}
+
+.linkedin-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* ENCABEZADO */
+.linkedin-header {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.linkedin-tag {
+    display: inline-block;
+    background: #eaf2ff;
+    color: #e5a126;
+    padding: 9px 19px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.linkedin-header h2 {
+    font-size: clamp(27px, 4vw, 40px);
+    font-weight: 800;
+    margin: 10px 0 17px;
+    color: #122d45;
+}
+
+.linkedin-header p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #687585;
+}
+
+/* INTRODUCCIÓN */
+.linkedin-intro {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #eaf2fc;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 45px;
+}
+
+.linkedin-icon {
+    background: #0a66c2;
+    color: white;
+    min-width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.linkedin-intro h3 {
+    font-size: 21px;
+    margin: 0 0 10px;
+}
+
+.linkedin-intro p {
+    color: #647386;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* TÍTULOS */
+.linkedin-section-title {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 30px;
+    color: #142e45;
+}
+
+/* TARJETAS */
+.linkedin-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.linkedin-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(26, 47, 68, 0.07);
+    position: relative;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+    border: 1px solid #edf0f5;
+}
+
+.linkedin-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(26, 47, 68, 0.12);
+}
+
+.linkedin-number {
+    position: absolute;
+    right: 22px;
+    top: 20px;
+    color: #dce6f3;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.linkedin-card-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf4ff;
+    border-radius: 13px;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.linkedin-card h3 {
+    font-size: 19px;
+    color: #18354d;
+    margin-bottom: 13px;
+}
+
+.linkedin-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #697787;
+}
+
+.linkedin-tip {
+    display: block;
+    background: #f1f7ff;
+    border-left: 3px solid #0a66c2;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #46617e;
+    margin-top: 17px;
+}
+
+/* EJEMPLO */
+.linkedin-example {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: #edf6f1;
+    padding: 40px;
+    border-radius: 17px;
+    margin-top: 45px;
+}
+
+.linkedin-example-content {
+    flex: 1;
+}
+
+.linkedin-example h3 {
+    font-size: 24px;
+    margin: 10px 0;
+    color: #183b32;
+}
+
+.linkedin-example p {
+    color: #64776f;
+    line-height: 1.7;
+}
+
+.linkedin-example blockquote {
+    background: white;
+    border-left: 4px solid #36a67a;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 7px;
+    color: #596b63;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.linkedin-example-icon {
+    font-size: 85px;
+    padding: 20px;
+}
+
+.linkedin-note {
+    font-size: 13px;
+}
+
+/* LISTA DE VERIFICACIÓN */
+.linkedin-checklist {
+    background: white;
+    padding: 35px;
+    margin-top: 35px;
+    border-radius: 16px;
+    box-shadow: 0 7px 22px rgba(26, 47, 68, 0.05);
+}
+
+.linkedin-checklist h3 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.linkedin-check-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.linkedin-check-items div {
+    background: #f5f8fc;
+    padding: 15px;
+    border-radius: 9px;
+    color: #53677a;
+    font-size: 14px;
+}
+
+/* LLAMADA A LA ACCIÓN */
+.linkedin-action {
+    text-align: center;
+    background: #eaf2ff;
+    padding: 45px 25px;
+    border-radius: 17px;
+    margin-top: 40px;
+}
+
+.linkedin-action h3 {
+    font-size: 25px;
+    color: #16334e;
+}
+
+.linkedin-action p {
+    color: #68798b;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.linkedin-button {
+    display: inline-block;
+    background: #0a66c2;
+    color: white !important;
+    text-decoration: none !important;
+    padding: 15px 28px;
+    border-radius: 9px;
+    font-weight: 700;
+    transition: background 0.3s ease;
+}
+
+.linkedin-button:hover {
+    background: #084d91;
+}
+
+.linkedin-action span {
+    display: block;
+    font-size: 12px;
+    color: #748398;
+    margin-top: 15px;
+}
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 900px) {
+    .linkedin-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .linkedin-guide {
+        padding: 45px 15px;
+    }
+
+    .linkedin-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .linkedin-intro {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .linkedin-example {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .linkedin-example-icon {
+        display: none;
+    }
+
+    .linkedin-check-items {
+        grid-template-columns: 1fr;
+    }
+
+    .linkedin-checklist {
+        padding: 25px 18px;
+    }
+}
