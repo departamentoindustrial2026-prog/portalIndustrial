@@ -6025,7 +6025,14 @@ CELULAR
     grid-column: 1;
     grid-row: 5;
 }
-
+.photo-six {
+    grid-column: 1;
+    grid-row: 6;
+}
+.photo-seven {
+    grid-column: 1;
+    grid-row: 7;
+}
 .photo-overlay {
     left: 18px;
     right: 18px;
@@ -6296,7 +6303,7 @@ CELULAR
     }
 }
 
-<style>
+
     .nota-directorio {
         margin-top: 15px;
         padding: 12px 15px;
